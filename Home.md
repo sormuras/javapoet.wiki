@@ -20,3 +20,4 @@ Java 8 and related utilities supporting [**JavaPoet**](https://github.com/square
 # TODO
 * Reflection-based builder support
 * Javax Model builder support
+* toString(), equals() and hashCode() implementation generators https://github.com/square/javapoet/issues/378
